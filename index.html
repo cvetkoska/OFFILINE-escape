@@ -174,8 +174,8 @@ footer a{color:#fff;margin:0 8px}
 </footer>
 
 <script>
-/* ПОСТАВИ ГИ ВАШИТЕ РЕАЛНИ ЛИНКОВИ ОВДЕ */
-var LINKS={ig:"https://www.instagram.com/offline_escapee/?hl=en",fb:"https://www.facebook.com/",tt:"https://www.tiktok.com/",survey:"https://forms.google.com/"};
+
+var LINKS={ig:"https://www.instagram.com/offline_escapee/?hl=en",fb:"https://www.facebook.com/",tt:"https://www.tiktok.com/",survey:"https://docs.google.com/forms/d/e/1FAIpQLSejJlfkUHQZjDFYoIEL2xGIFYxMu0zK49k9CPuou4GcpYX7Pg/viewform?usp=publish-editor"};
 ["ig","fb","tt","survey"].forEach(function(k){var e=document.getElementById(k);if(e)e.href=LINKS[k]});
 document.querySelectorAll("[data-pkg]").forEach(function(a){a.addEventListener("click",function(){document.querySelector("#bk [name=p]").value=a.dataset.pkg})});
 document.getElementById("copy").onclick=function(){try{navigator.clipboard.writeText("OFFLINE10")}catch(e){}this.textContent="Копирано ✓"};
